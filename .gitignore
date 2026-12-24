@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.csv
+*.json
+*.log
+*.xls
+*.xlsx
+.env
+.env.*
+!/example_serials.csv
+!/example_log.json

@@ -1,0 +1,17 @@
+{
+  "simulation": true,
+  "portal_placeholder": "https://portal.example.invalid",
+  "command": {
+    "mode": "custom",
+    "value": "SIM-CHECK"
+  },
+  "device_count": 8,
+  "batches": [
+    {
+      "batch": 1,
+      "simulated_offset_seconds": 0,
+      "device_count": 8,
+      "status": "simulated"
+    }
+  ]
+}
